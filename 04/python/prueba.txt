@@ -1,0 +1,16 @@
+Programación Orientada a Objetos
+
+La programación orientada a objetos organiza el software en clases y objetos.
+Una clase describe los atributos y los métodos que comparten sus instancias.
+Un objeto es una instancia concreta de una clase, con su propio estado.
+
+Los principios principales son la encapsulación, la herencia, el polimorfismo
+y la abstracción. La encapsulación protege el estado interno del objeto y
+expone únicamente las operaciones necesarias.
+
+Python permite definir clases con la palabra clave class y crear objetos
+invocando el constructor de la clase. Los métodos reciben la instancia como
+primer argumento, por convención llamado self.
+
+Este archivo se utiliza para demostrar la lectura de archivos de texto
+mediante un flujo de bytes en el ejercicio 6.8.

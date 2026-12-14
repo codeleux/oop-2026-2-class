@@ -1,0 +1,13 @@
+academic integrity/
+__pycache__/
+*.pyc
+.kilo/
+.kilocode/
+.opencode/
+.claude/
+.cursor/
+.continue/
+.windsurf/
+.aider*
+AGENTS.md
+CLAUDE.md
